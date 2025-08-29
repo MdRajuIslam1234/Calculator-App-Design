@@ -1,0 +1,162 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* For navigation Manu */
+
+body{
+  background-color: #17062A;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.calapp{
+  width: 380px;
+}
+
+.navigation{
+  width: 380px;
+  color:#F4DC71;
+}
+
+ul{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  list-style: none;
+}
+
+ul li:first-child{
+  margin-right: auto;
+  margin-left:-38px;
+}
+
+li a{
+  text-decoration: none;
+  color: #F4DC71;
+}
+ ul li:first-child a:nth-child(1){
+  font-size: 25px;
+  font-weight: bold;
+}
+
+ul li:nth-child(2) a{
+  margin-right: 10px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+p{
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+}
+
+.toggle-bar{
+  background-color:#1E0836;
+  width: 55px;
+  height: 19px;
+  border-radius: 5px;
+  position:relative;
+  cursor: pointer;
+}
+
+[name=posi]{
+  display: none;
+}
+
+.circle{
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: #84F3ED;
+  border-radius: 50%;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* For Output fild */
+
+#output-fild{
+  width: 100%;
+  height: 80px;
+  margin-top: 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #1E0836;
+}
+
+/* For keypad */
+
+.keypad-fild{
+  width: 100%;
+  background-color: #1E0836;
+  margin-top: 15px;
+  border-radius: 6px;
+  padding: 20px 15px;
+}
+
+.button-line{
+  display: flex;
+  justify-content: space-between;
+}
+
+.button{
+  width: 50px;
+  height: 45px;
+  margin:5px;
+  background-color: #331B4D;
+  flex-grow:1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: #F4DC71;
+  border-radius: 5px;
+  border-bottom: 3px solid #861D9E;
+}
+
+#reset{
+  background-color: #56077C;
+  color:white;
+  border-bottom: 3px solid #C018F6;
+}
+
+#equal{
+  background-color: #00DECF ;
+  color:black;
+  border-bottom: 3px solid #72FBF3;
+}
+
+#delete{
+  background-color: #560879;
+  border-bottom: 3px solid #C017F6;
+}
+
+#reset, #delete{
+  font-size: 25px;
+}
+
+#reset:hover{
+background-color: #8631B0;
+cursor: pointer;
+}
+
+#equal:hover{
+  background-color: #94FFF9;
+  cursor: pointer;
+}
+#delete:hover{
+  background-color: #8333B0;
+  cursor: pointer;
+}
+
+.button:hover{
+  background-color: #6B34AC;
+  cursor: pointer;
+}

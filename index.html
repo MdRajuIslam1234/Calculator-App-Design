@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator App Design.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- For Navigation Manu -->
+  <div class="calapp">
+     <div class="navigation">
+      <ul>
+        <li><a href="#">Calc</a></li>
+        <li><a href="#">THEME</a></li>
+        <li>
+          <p>
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+          </p>
+          <div class="toggle-bar">
+            <input type="radio" name="posi" id="position1">
+            <label for="position1"></label>
+
+            <input type="radio" name="posi" id="position2">
+             <label for="position2"></label>
+
+            <input type="radio" name="posi" id="position3">
+            <label for="position3"></label>
+
+            <span class="circle"></span>
+          </div>
+        </li>
+      </ul>
+     </div>
+
+     <!-- For Output fild -->
+
+
+     <div class="output-fild">
+      <input type="text" id="output-fild" readonly>
+     </div>
+
+
+     <!-- For Keypad  -->
+
+     <div class="keypad-fild">
+
+      <div class="button-line">
+        <div class="button">7</div>
+        <div class="button">8</div>
+        <div class="button">9</div>
+        <div class="button" id="delete">DEL</div>
+      </div>
+      <div class="button-line">
+         <div class="button">4</div>
+        <div class="button">5</div>
+        <div class="button">6</div>
+        <div class="button">+</div>
+      </div>
+      <div class="button-line">
+         <div class="button">1</div>
+        <div class="button">2</div>
+        <div class="button">3</div>
+        <div class="button">-</div>
+      </div>
+      <div class="button-line">
+         <div class="button">.</div>
+        <div class="button">0</div>
+        <div class="button">/</div>
+        <div class="button">x</div>
+      </div>
+      <div class="button-line">
+         <div class="button" id="reset">RESET</div>
+        <div class="button" id="equal">=</div>
+      </div>
+
+     </div>
+
+  </div> 
+</body>
+</html>
